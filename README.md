@@ -61,7 +61,7 @@ Check out the live, deployed version of this project:
 
 ## 💡 How It Works
 
-- 📈 **Fetches stock data** for selected symbols (e.g., `AAPL`, `MSFT`) using the [Twelve Data API](https://twelvedata.com).
+- 📈 **Fetches stock data** for selected symbols (e.g., `AAPL`, `MSFT`, `ETF`) using the [Twelve Data API](https://twelvedata.com).
 - 🔄 **Updates every 10 seconds** with fresh prices and % change.
 - 🛡️ **Fallback mock data** is displayed if the API fails or reaches its limit.
 - 🔍 **Search bar** lets users filter stocks by company name or ticker symbol.
